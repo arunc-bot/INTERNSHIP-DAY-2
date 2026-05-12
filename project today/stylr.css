@@ -1,0 +1,29 @@
+body{
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+#DIST{
+    text-align: center;
+}
+
+#style{
+    text-align: center;
+
+}
+#font{
+    font-style: italic;
+}
+#fonts{
+    font-style: oblique;
+   
+    font-size: medium;
+}
+#tour{
+    font-size: large;
+}
+#cont{
+text-align: center;
+color: aqua;
+}
